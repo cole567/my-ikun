@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简介 | 蓝陌</title>
+    <style>
+        /* --- 全局样式 --- */
+        :root {
+            --primary-color: #2563eb; /* 主色调：蓝色 */
+            --bg-color: #f8fafc;      /* 背景色 */
+            --card-bg: #ffffff;       /* 卡片背景 */
+            --text-main: #1e293b;     /* 主字体颜色 */
+            --text-sub: #64748b;      /* 副字体颜色 */
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        ul { list-style: none; padding: 0; }
+
+        /* --- 导航栏 --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            background: var(--card-bg);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo { font-weight: bold; font-size: 1.2rem; }
+        .nav-links a { margin-left: 20px; color: var(--text-sub); font-size: 0.9rem; }
+        .nav-links a:hover { color: var(--primary-color); }
+
+        /* --- 容器 --- */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- 头部介绍 (Hero) --- */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+        
+        /* 头像样式 */
+        .avatar {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--card-bg);
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
+            margin-bottom: 20px;
+        }
+
+        .hero h1 { font-size: 2.5rem; margin: 10px 0; }
+        .hero .tagline { color: var(--text-sub); font-size: 1.2rem; }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 25px;
+            margin-top: 20px;
+            font-weight: 500;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3); }
+
+        /* --- 卡片通用样式 --- */
+        .section-card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+        }
+        
+        h2 { border-left: 5px solid var(--primary-color); padding-left: 15px; margin-top: 0; }
+
+        /* --- 技能标签 --- */
+        .skills-wrapper { display: flex; flex-wrap: wrap; gap: 10px; }
+        .skill-tag {
+            background: #eff6ff;
+            color: var(--primary-color);
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* --- 作品集/经历 --- */
+        .item { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #f1f5f9; }
+        .item:last-child { border-bottom: none; }
+        .item-title { font-weight: bold; font-size: 1.1rem; }
+        .item-date { color: var(--text-sub); font-size: 0.85rem; margin-bottom: 8px; }
+
+        /* --- 页脚 --- */
+        footer { text-align: center; padding: 40px; color: var(--text-sub); font-size: 0.9rem; }
+
+        /* --- 手机适配 --- */
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+            .section-card { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航 -->
+    <nav>
+        <div class="logo">蓝陌</div>
+        <div class="nav-links">
+            <a href="#about">关于</a>
+            <a href="#projects">经历</a>
+            <a href="#contact">联系</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <!-- 个人主要信息 -->
+        <section class="hero">
+            <!-- 请将下面的 src 换成你自己的照片链接，或者本地图片路径 -->
+            <img src="R.jpg">
+            <h1>你好，我是 蓝陌 👋</h1>
+            <p class="tagline">ikun忠实粉丝 / 唱跳rap爱好者 / 头号黑粉</p>
+            <a href="3551479827@qq.com" class="btn">联系我</a>
+        </section>
+
+        <!-- 关于我 -->
+        <section id="about" class="section-card">
+            <h2>关于我</h2>
+            <p>
+                我是IKUN，一个对蔡徐坤的爱坚定不移的人。我比流言蜚语先认识他，不在他巅峰时慕名而来，也不会在他低谷时离他而去。他的努力和坚持让我明白，追星不仅是喜欢，更是相互陪伴、共同成长。无论前路如何，我都将保持炙热，坚持下去，因为他值得我珍藏一生。
+            </p>
+        </section>
+
+        <!-- 技能 -->
+        <section class="section-card">
+            <h2>技能专长</h2>
+            <div class="skills-wrapper">
+                <!-- 在这里修改你的技能 -->
+                <span class="skill-tag">唱歌</span>
+                <span class="skill-tag">跳舞</span>
+                <span class="skill-tag">Rap</span>
+            </div>
+        </section>
+
+        <!-- 经历/项目 -->
+        <section id="projects" class="section-card">
+            <h2>个人经历 / 代表作</h2>
+            
+            <div class="item">
+                <div class="item-title">社交平台 - ikun守护者</div>
+                <div class="item-date">2018 - 至今</div>
+                <p>对微博、抖音、小红书、快手等社交平台守护蔡徐坤，积极参与其各种话题</p>
+            </div>
+
+            <div class="item">
+                <div class="item-title">与黑粉全力对抗</div>
+                <div class="item-date">2018 - 2025</div>
+                <p>在各社交平台与黑粉对抗，取得优异成绩</p>
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section id="contact" class="section-card" style="text-align: center;">
+            <h2>保持联系</h2>
+            <p>如果你也是ikun，欢迎随时与我交流。</p>
+            <p style="font-size: 1.2rem; font-weight: bold; color: var(--primary-color);">
+                your-email@example.com
+            </p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 蓝陌. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
